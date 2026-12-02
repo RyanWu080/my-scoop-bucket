@@ -21,6 +21,7 @@
 | `dlss-5-manager` | [DLSS 5 Manager](https://github.com/NODIX-TECH/DLSS-5-MANAGER) | 正式版 | x64 |
 | `quickinput` | [QuickInput](https://github.com/ChiyukiGana/Quickinput) | 正式版 | x64 |
 | `pylux` | [Pylux](https://github.com/ForWard-Technologies-LLC/Pylux) | 正式版 | x64 |
+| `reims-go` | [Reims-Go](https://github.com/Nwflower/Reims-Go) | 正式版 | x64 |
 | `easycliproxyapi` | [EasyCLIProxyAPI](https://github.com/router-for-me/EasyCLIProxyAPI) | 正式版 | x64、ARM64 |
 | `fh-dualsense-enhanced` | [FH DualSense Enhanced](https://github.com/piereacy/FH-DualSense-Enhanced) | 正式版 | x64 |
 | `server-picker-x` | [Server Picker X](https://github.com/FN-FAL113/server-picker-x) | 正式版 | x64 |
@@ -81,6 +82,7 @@ A personal [Scoop](https://scoop.sh) bucket for official PCL CE, a fork with reg
 | `dlss-5-manager` | [DLSS 5 Manager](https://github.com/NODIX-TECH/DLSS-5-MANAGER) | Stable | x64 |
 | `quickinput` | [QuickInput](https://github.com/ChiyukiGana/Quickinput) | Stable | x64 |
 | `pylux` | [Pylux](https://github.com/ForWard-Technologies-LLC/Pylux) | Stable | x64 |
+| `reims-go` | [Reims-Go](https://github.com/Nwflower/Reims-Go) | Stable | x64 |
 | `easycliproxyapi` | [EasyCLIProxyAPI](https://github.com/router-for-me/EasyCLIProxyAPI) | Stable | x64, ARM64 |
 | `fh-dualsense-enhanced` | [FH DualSense Enhanced](https://github.com/piereacy/FH-DualSense-Enhanced) | Stable | x64 |
 | `server-picker-x` | [Server Picker X](https://github.com/FN-FAL113/server-picker-x) | Stable | x64 |
