@@ -1,12 +1,12 @@
 {
-    "version": "0.2.13",
+    "version": "0.2.15",
     "description": "Windows desktop and command-line manager for reims-vgpu macOS virtual machines.",
     "homepage": "https://github.com/Nwflower/Reims-Go",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/Nwflower/Reims-Go/releases/download/v0.2.13/reims-go-v0.2.13-windows-amd64.zip",
-            "hash": "3bf4d202f892da254c86cc0a292fa8058c1f384680767fd6d8b1459df7b2f724"
+            "url": "https://github.com/Nwflower/Reims-Go/releases/download/v0.2.15/reims-go-v0.2.15-windows-amd64.zip",
+            "hash": "90c305a05338969b69391b2dc21730e276883cbd95256064dd709260d41e6171"
         }
     },
     "pre_install": "Rename-Item -LiteralPath \"$dir\\reims-go-v$version-windows-amd64.exe\" -NewName reims-go.exe -ErrorAction Stop",
