@@ -1,17 +1,17 @@
 {
-    "version": "3.0.2",
+    "version": "3.0.3",
     "description": "Download assistant for Xbox, Microsoft Store and other gaming platforms.",
     "homepage": "https://github.com/skydevil88/XboxDownload",
     "license": "Unknown",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/skydevil88/XboxDownload/releases/download/v3.0.2/XboxDownload-windows-x64.zip",
-            "hash": "584b11c5c9064d46d6c1d663b9da4f5f76e444696f2b2e88388c3fbb0d49661f",
+            "url": "https://github.com/skydevil88/XboxDownload/releases/download/v3.0.3/XboxDownload-windows-x64.zip",
+            "hash": "42a4335cddb2c9267faf1035a50d4fc420ea760a313c36612cb351bf82bad76b",
             "extract_dir": "XboxDownload-windows-x64"
         },
         "arm64": {
-            "url": "https://github.com/skydevil88/XboxDownload/releases/download/v3.0.2/XboxDownload-windows-arm64.zip",
-            "hash": "06cd1002551842ec1387849167fa56badd056129d30b8c7940359c3d302ec736",
+            "url": "https://github.com/skydevil88/XboxDownload/releases/download/v3.0.3/XboxDownload-windows-arm64.zip",
+            "hash": "a152ad4fbaa8cc1f4107bf2b0ffc8a8894b8b8583a139600d1264cb39edfaeb6",
             "extract_dir": "XboxDownload-windows-arm64"
         }
     },
